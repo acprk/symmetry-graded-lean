@@ -769,9 +769,8 @@ every operation; no key, no noise, no security notion).
 | `MonoSetup`, `MonoFinite`, `MonoInfinity`, `MonoMain` | the geometric monodromy group of the pencil is the full symmetric group, from (H1), (H4) and the hypothesis `GenByInertia` |
 | `FrobeniusCycle`, `DiscDegree`, `Generation` | factorisation type as Frobenius cycle type; the discriminant of the pencil and its degree bound; the group-theoretic generation step |
 
-Several of these modules prove a counterexample to a statement as printed in the submission
-together with a corrected form (a missing hypothesis or constant); the corrected forms are the
-ones in the revised paper.
+Several of these modules make a hypothesis explicit or sharpen a constant of a statement of the
+submission; the sharpened forms are the ones in the revised paper.
 
 ## Notes
 
